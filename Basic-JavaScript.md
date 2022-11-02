@@ -237,4 +237,52 @@ const myStr = "My name is ";
 const newStr = myStr + "James";
 ```
 
+### More String Operations:
 
+We can find the length of a string by adding ```.length``` to the end of a string.
+```js
+console.log("My Name is".length);
+// output would be 10.
+```
+
+We can aslo do the follwoing:
+```js
+let myStr = "My Name is";
+console.log(myStr.length);
+// output would be 10.
+```
+
+We can find the first character in a string by using bracket notation.
+
+**NB** Most programming languages do not start counting at 1, but at 0. This is called **Zero-based** indexing.
+
+```js
+const firstName = "Charles";
+const firstLetter = firstName[0];
+// Output will be "C".
+```
+
+We can use bracket notation to find the Nth charachter in a string aswell.
+```js
+const firstName = "Ada";
+const secondLetterOfFirstName = firstName[1];
+// Output will be "d".
+```
+
+To find the last character in a string we have to think about counting from the back. i.e.
+```js
+const firstName = "Ada";
+const lastLetter = firstName[firstName.length - 1];
+// Output will be "a".
+```
+
+We can use the same principle to find the _ Nth-to-last character_. If we want to find the third to last character in ```Augusta```, we would do the following:
+```js
+const firstName = "Augusta";
+const thirdToLastLetter = firstName[firstName.length - 3];
+// Output will be "s".
+```
+
+we use the ```.length``` function, because we might not always know how long a string is.
+
+Strings in JavaScript are immutable, meaning you cannot change the first character in a string to something else. This does not mean you cannot reassign a string to something else.
