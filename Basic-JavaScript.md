@@ -19,5 +19,26 @@ ex:
 /*This is
 a multiline
 comment*/
-
+```
 It is good practice to write comments as you code to clarify what your code does.
+
+## Data Types:
+JavaScript has 8 data types:
+
+1 - undifined
+2 - null
+3 - boolean
+4 - string
+5 - symbol
+6 - bigint
+7 - number 
+8 - object
+
+Variables allows us to store and manipulate data. We use a "label" to point to the data rather than using the data itself. Any of the 8 datatypes can be stored within a variable. 
+
+We create/declare a variable in the following way:
+```JavaScript
+var myName;
+```
+
+This creates a variable called "myName" Variable names can contain numbers,letters "$" or "_" but cannot contain spaces or start with a number.
