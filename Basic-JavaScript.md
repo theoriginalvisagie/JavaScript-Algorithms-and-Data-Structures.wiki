@@ -23,6 +23,7 @@ comment*/
 It is good practice to write comments as you code to clarify what your code does.
 
 # Data Types and Variables:
+## Data Types:
 JavaScript has 8 data types:
 
 1. undifined
@@ -34,6 +35,7 @@ JavaScript has 8 data types:
 7. number 
 8. object
 
+## Variables:
 Variables allows us to store and manipulate data. We use a "label" to point to the data rather than using the data itself. Any of the 8 datatypes can be stored within a variable. 
 
 We create/declare a variable in the following way:
@@ -56,3 +58,15 @@ You can also declare a variable and assign a value to it in the same line.
 ```js
 var myName = "Your Name";
 ```
+
+You can also assign one variable to another.
+```js
+var myName = "Name";
+var newVariable = myName;
+```
+
+As in the above examples we have been using the string variable in JavaScript. This is called a string literal. A string is a series of zero or more characters enclosed in single or double quotes. Numbers on the other hand do not contain the quotes, ex:
+```js
+var myNum = 5;
+```
+
