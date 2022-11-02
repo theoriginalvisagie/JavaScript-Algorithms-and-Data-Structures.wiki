@@ -100,7 +100,7 @@ If you try and reassign a "const" your console will throw an error to you.
 
 **NB!** It is common practice to use uppercase letter when using immutable(const) variables.
 
-### Basic Math Operations
+### Basic Math Operations:
 JavaScript uses the following operators to do basic mathematical calculations, "+","-","*","/".
 ```js
 var addNumbers = 10 + 10; // this equates to 20.
@@ -219,3 +219,4 @@ You would do it as follows:
 ```js
 const myStr = "FirstLine\n\t\\SecondLine\nThirdLine";
 ```
+
