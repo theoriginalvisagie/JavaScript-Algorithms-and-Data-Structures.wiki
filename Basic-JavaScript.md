@@ -22,7 +22,7 @@ comment*/
 ```
 It is good practice to write comments as you code to clarify what your code does.
 
-# Data Types:
+# Data Types and Variables:
 JavaScript has 8 data types:
 
 1. undifined
