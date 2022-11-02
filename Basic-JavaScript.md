@@ -130,3 +130,25 @@ myNum++; // Result is 11.
 var myNum = 10;
 myNum--; // Result is 9.
 ```
+
+You can also store decimal numbers. Decimal numbers are sometimes referred to as _floating point_ numbers or _floats_.
+```js
+const OUR_DECIMAL = 5.7;
+```
+
+You can do the same basic math computations with floats as we did with normal numbers.
+
+### Remainders:
+The remainder operator % gives the remainder of the division of two numbers.
+```js
+5 % 2 = 1 because
+Math.floor(5 / 2) = 2 (Quotient)
+2 * 2 = 4
+5 - 4 = 1 (Remainder)
+```
+
+One can check if a number is odd or even by checking the remainder of the division between a number and 2.
+```js
+17 % 2 = 1 (17 is Odd)
+48 % 2 = 0 (48 is Even)
+```
