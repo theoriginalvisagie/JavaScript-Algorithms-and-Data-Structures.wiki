@@ -42,3 +42,17 @@ var myName;
 ```
 
 This creates a variable called "myName" Variable names can contain numbers,letters "$" or "_" but cannot contain spaces or start with a number.
+
+You can store a value within the variable with the assignment operator (=).
+
+```js
+var myName;
+myName = "Your Name";
+```
+
+If you have any calculations to the right of the assignment operator, it will be calculated first and the stored in the variable.
+
+You can also declare a variable and assign a value to it in the same line.
+```js
+var myName = "Your Name";
+```
