@@ -175,3 +175,47 @@ This also works with multiplication and division:
 myVar *= 5;
 myVar /= 5;
 ```
+
+### String Operations:
+We know know that a string starts and ends with a single or double quote. What would we need to do if we need to assign the following to a string variable: ```Alan said, "Peter is learning JavaScript."```. 
+
+We can _escape_ a string in JavaScript:
+```js
+const sampleStr = "Alan said, \"Peter is learning JavaScript\".";
+```
+
+We use ```\"\"``` to escape a string. This means that JavaScript will encapsulate everything between the \"\" in quotes for us.
+
+You  can start and end a string in either single or double quotes, so long as the start quote and the end quote match. We might want to include quotes within a string or save a ```<a>``` with various attributes. The issue arises when you need to use the outermost quotes within the string. We arok around this by using the back slash(\).
+
+```js
+const goodStr = 'Jake asks Finn, "Hey, let\'s go on an adventure?"'; 
+```
+
+Quotes are not always the only things we need to escape. The main reason why we escape strings are:
+1. To allow you to use characters you may not otherwise be able to type out, such as a newline.
+2. To allow you to represent multiple quotes in a string without JavaScript misinterpreting what you mean.
+
+Below is a table of escaped examples:
+|Code|Output|
+|---|---|
+|```\'```|Single Quote|
+|```\"```|Double Quote|
+|```\\```|Backslash|
+|```\n```|Newline|
+|```\t```|Tab|
+|```\r```|Carrige Return|
+|```\b```|Word Boundary|
+|```\f```|Form Feed|
+
+If you wnat to out put the follwoing:
+```
+FirstLine
+    \SecondLine
+ThirdLine
+```
+
+You would do it as follows:
+```js
+const myStr = "FirstLine\n\t\\SecondLine\nThirdLine";
+```
