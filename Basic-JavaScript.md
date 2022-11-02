@@ -152,3 +152,26 @@ One can check if a number is odd or even by checking the remainder of the divisi
 17 % 2 = 1 (17 is Odd)
 48 % 2 = 0 (48 is Even)
 ```
+### Compound Assignment:
+We often increase or decrease variables in programming. It has become such common practice that there are methods built into JavaScript to simplify the task for us. 
+
+For example, if we wanted to add x value to a variable, rather then doing:
+```js
+myVar = myVar + 5;
+```
+
+We would use the following instead:
+```js
+myVar += 5;
+```
+
+This means every time this action is performed, ```myVar``` will increase by 5, the reverse is also true, i.e.
+```js
+myVar -= 5;
+```
+
+This also works with multiplication and division:
+```js
+myVar *= 5;
+myVar /= 5;
+```
