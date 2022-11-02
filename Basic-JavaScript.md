@@ -91,3 +91,42 @@ the above code will throw an error in your console:
 ```
 SyntaxError: unknown: Identifier 'name' has already been declared.
 ```
+
+You can also use "const" to declare a variable. const Has all the benefits of let and it is read-only.
+```js
+const FAV_PET = "Cats";
+```
+If you try and reassign a "const" your console will throw an error to you.
+
+**NB!** It is common practice to use uppercase letter when using immutable(const) variables.
+
+### Basic Math Operations
+JavaScript uses the following operators to do basic mathematical calculations, "+","-","*","/".
+```js
+var addNumbers = 10 + 10; // this equates to 20.
+var subtractNumbers = 20 - 10; // this equates to 10.
+var divedNumbers = 20 / 10; // this equates to 2.
+var multiplyNumbers = 10 * 2; // this equates to 20.
+```
+
+In order to increment or decrement a number there are two ways:
+```js
+// Increment: 
+var myNum = 10;
+myNum = myNum + 1; // Result is 11.
+
+// Decrement:
+var myNum = 10;
+myNum = myNum - 1; // Result is 9.
+```
+
+The better way to do it is:
+```js
+// Increment: 
+var myNum = 10;
+myNum++; // Result is 11.
+
+// Decrement:
+var myNum = 10;
+myNum--; // Result is 9.
+```
