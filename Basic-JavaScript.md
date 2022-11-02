@@ -7,13 +7,13 @@ Comments are lines of code that get ignored by JavaScript. We use them to commen
 
 There are two ways to write comments in JavaScript:
 
-1- Using the ```//```. This is called a single line comment.
+1 - Using the ```//```. This is called a single line comment.
 ex:
 ```js
 //A Single Line Comment
 ```
 
-2- ```/**/``` A multiline comment.
+2 - ```/**/``` A multiline comment.
 ex:
 ```js
 /*This is
@@ -25,19 +25,19 @@ It is good practice to write comments as you code to clarify what your code does
 ## Data Types:
 JavaScript has 8 data types:
 
-1 - undifined
-2 - null
-3 - boolean
-4 - string
-5 - symbol
-6 - bigint
-7 - number 
-8 - object
+1. undifined
+2. null
+3. boolean
+4. string
+5. symbol
+6. bigint
+7. number 
+8. object
 
 Variables allows us to store and manipulate data. We use a "label" to point to the data rather than using the data itself. Any of the 8 datatypes can be stored within a variable. 
 
 We create/declare a variable in the following way:
-```JavaScript
+```js
 var myName;
 ```
 
