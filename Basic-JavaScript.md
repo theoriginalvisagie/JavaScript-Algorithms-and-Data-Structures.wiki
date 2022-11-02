@@ -220,3 +220,21 @@ You would do it as follows:
 const myStr = "FirstLine\n\t\\SecondLine\nThirdLine";
 ```
 
+In JavaScript there is a concept called **Concatenation**. This is when we combine two or more strings into one single string. We use the ```+``` operator to do so.
+```js
+const combinedString = "The first string " + "the second string.";
+```
+
+We can also use the ```+=``` to combine strings:
+```js
+let string = "First part. ";
+string += "Second part.";
+```
+
+You can insert one or more variables into a string by using the concatenation operator(+).
+```js
+const myStr = "My name is ";
+const newStr = myStr + "James";
+```
+
+
