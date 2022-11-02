@@ -70,3 +70,24 @@ As in the above examples we have been using the string variable in JavaScript. T
 var myNum = 5;
 ```
 
+In JavaScript all variables and functions are case sensitive, meaning that ```myVar``` is not the same as ```MYVAR```.
+
+Best practice is to write variable names using camelCasing. 
+
+A big issue with declaring a variable using "var" is that one can easly overwrite a previosly declared valriable. 
+```js
+var name = "James";
+var name = "Susan";
+```
+
+JavaScript one throw an error. To overcome this "let" was introduced in ES6.
+
+```js
+let name = "James";
+let name = "Susan";
+```
+
+the above code will throw an error in your console:
+```
+SyntaxError: unknown: Identifier 'name' has already been declared.
+```
