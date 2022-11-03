@@ -197,16 +197,16 @@ Quotes are not always the only things we need to escape. The main reason why we 
 2. To allow you to represent multiple quotes in a string without JavaScript misinterpreting what you mean.
 
 Below is a table of escaped examples:
-|Code|Output|
-|---|---|
-|```\'```|Single Quote|
-|```\"```|Double Quote|
-|```\\```|Backslash|
-|```\n```|Newline|
-|```\t```|Tab|
-|```\r```|Carrige Return|
-|```\b```|Word Boundary|
-|```\f```|Form Feed|
+| Code     | Output         |
+| -------- | -------------- |
+| ```\'``` | Single Quote   |
+| ```\"``` | Double Quote   |
+| ```\\``` | Backslash      |
+| ```\n``` | Newline        |
+| ```\t``` | Tab            |
+| ```\r``` | Carrige Return |
+| ```\b``` | Word Boundary  |
+| ```\f``` | Form Feed      |
 
 If you wnat to out put the follwoing:
 ```
@@ -296,7 +296,7 @@ We declare arrays in JavaScript the following way:
 const FOOD = ["Apple","Burger","Fries"];
 ```
 
-The beauty about arrays is we can nest the. this is called _multidimentional_ arrays.
+The beauty about arrays is we can nest the. this is called _multi-dimensional_ arrays.
 ```js
 const TEAMS = [
     ["Bulls",23],
@@ -311,3 +311,58 @@ const MY_NUMBERS = [50,60,70];
 console.log(MY_NUMBERS[0]);
 // Output will be "50".
 ```
+
+Unlike strings, we can change the indexes and values of an array even though it has been defiened as a constant.
+
+```js
+const MY_ARRAY = [50,40,30];
+MY_ARRAY[0] = 15;
+// Output is [15,40,30];
+```
+
+As mentioned earlier, we can stroe arrays, within arrays. Once again this is called _multi-dimensional_ arrays. When we use brackets to access our arrays, the first set referes to the outermost level of the array and each subsequent set referes to that level.
+
+```js
+const arr = [
+  [1, 2, 3],
+  [4, 5, 6],
+  [7, 8, 9],
+  [[10, 11, 12], 13, 14]
+];
+
+const subarray = arr[3]; // Output of [[10, 11, 12], 13, 14]
+const nestedSubarray = arr[3][0]; // Output of [10, 11, 12]
+const element = arr[3][0][1]; // Output of 11
+```
+
+To add data to the end of an array we use ```.push()```. 
+```js
+const arr1 = [1, 2, 3];
+arr1.push(4); // Output of  [1, 2, 3, 4]
+
+const arr2 = ["Stimpson", "J", "cat"];
+arr2.push(["happy", "joy"]); // Output of  ["Stimpson", "J", "cat","happy", "joy"]
+```
+
+We can also add elements to the start of an array by using ```.unshift()```.
+```js
+const ourArray = ["Stimpson", "J", "cat"];
+ourArray.unshift("Happy");
+// Output of  ["Happy","Stimpson", "J", "cat"]
+```
+
+To remove data off of the end of an array we use ```.pop()```. We can strore this "popped" of value by assigning it to a variable.
+```js
+const threeArr = [1, 4, 6];
+const oneDown = threeArr.pop();
+console.log(oneDown); // Output of 6
+console.log(threeArr); // Output of [1, 4]
+```
+
+If we want to remove the first element of an array we use ```.shift()```.
+```js
+const ourArray = ["Stimpson", "J", ["cat"]];
+const removedFromOurArray = ourArray.shift(); // Output of "Stimpson"
+```
+
+# Functions:
