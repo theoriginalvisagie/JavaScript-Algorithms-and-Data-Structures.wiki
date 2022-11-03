@@ -204,11 +204,11 @@ Below is a table of escaped examples:
 | ```\\``` | Backslash      |
 | ```\n``` | Newline        |
 | ```\t``` | Tab            |
-| ```\r``` | Carrige Return |
+| ```\r``` | Carriage Return |
 | ```\b``` | Word Boundary  |
 | ```\f``` | Form Feed      |
 
-If you wnat to out put the follwoing:
+If you want to out put the following:
 ```
 FirstLine
     \SecondLine
@@ -245,7 +245,7 @@ console.log("My Name is".length);
 // output would be 10.
 ```
 
-We can aslo do the follwoing:
+We can also do the following:
 ```js
 let myStr = "My Name is";
 console.log(myStr.length);
@@ -262,7 +262,7 @@ const firstLetter = firstName[0];
 // Output will be "C".
 ```
 
-We can use bracket notation to find the Nth charachter in a string aswell.
+We can use bracket notation to find the Nth character in a string as well.
 ```js
 const firstName = "Ada";
 const secondLetterOfFirstName = firstName[1];
@@ -312,7 +312,7 @@ console.log(MY_NUMBERS[0]);
 // Output will be "50".
 ```
 
-Unlike strings, we can change the indexes and values of an array even though it has been defiened as a constant.
+Unlike strings, we can change the indexes and values of an array even though it has been defined as a constant.
 
 ```js
 const MY_ARRAY = [50,40,30];
@@ -320,7 +320,7 @@ MY_ARRAY[0] = 15;
 // Output is [15,40,30];
 ```
 
-As mentioned earlier, we can stroe arrays, within arrays. Once again this is called _multi-dimensional_ arrays. When we use brackets to access our arrays, the first set referes to the outermost level of the array and each subsequent set referes to that level.
+As mentioned earlier, we can store arrays, within arrays. Once again this is called _multi-dimensional_ arrays. When we use brackets to access our arrays, the first set refers to the outermost level of the array and each subsequent set refers to that level.
 
 ```js
 const arr = [
