@@ -286,3 +286,5 @@ const thirdToLastLetter = firstName[firstName.length - 3];
 we use the ```.length``` function, because we might not always know how long a string is.
 
 Strings in JavaScript are immutable, meaning you cannot change the first character in a string to something else. This does not mean you cannot reassign a string to something else.
+
+## Arrays:
