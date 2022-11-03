@@ -288,3 +288,26 @@ we use the ```.length``` function, because we might not always know how long a s
 Strings in JavaScript are immutable, meaning you cannot change the first character in a string to something else. This does not mean you cannot reassign a string to something else.
 
 # Arrays:
+
+An array is a collection of similar data elements stored at contiguous memory locations. It is the simplest data structure where each data element can be accessed directly by only using its index number.
+
+We declare arrays in JavaScript the following way:
+```js
+const FOOD = ["Apple","Burger","Fries"];
+```
+
+The beauty about arrays is we can nest the. this is called _multidimentional_ arrays.
+```js
+const TEAMS = [
+    ["Bulls",23],
+    ["White Sox", 45]    
+];
+```
+
+As we saw with the characters of strings, arrays are also **zero-indexed**, meaning the first item in an array has a key of 0;
+If we have an array containing the following numbers, ```50,60,70``` and we would like to access the number "50", we would do it as follows:
+```js
+const MY_NUMBERS = [50,60,70];
+console.log(MY_NUMBERS[0]);
+// Output will be "50".
+```
