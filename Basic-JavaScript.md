@@ -368,27 +368,27 @@ const removedFromOurArray = ourArray.shift(); // Output of "Stimpson"
 # Functions:
 
 ## Define a function:
-We can devide our code into resuables blocks called functions. Below is an example of one:
+We can divide our code into reusables blocks called functions. Below is an example of one:
 ```js
 function helloWord() {
   console.log("Hello World");
 }
 ```
 
-You can call or "invokde" the funtion by using its name and a set of parentheses: ```helloWorld();```.
-Thsi will print out the words "Hello World" toyour console.
+You can call or "invoke" the function by using its name and a set of parentheses: ```helloWorld();```.
+This will print out the words "Hello World" to your console.
 
-## Funciton parameters:
-We can pass values to a function by using **parameters**. These are arguments we give to the function to be able to use them within it. Paramters are variables that act as placeholders for the values that are to be input to a function when it is called.
+## Function parameters:
+We can pass values to a function by using **parameters**. These are arguments we give to the function to be able to use them within it. Parameters are variables that act as placeholders for the values that are to be input to a function when it is called.
 
-The following funciton has two paramaters, _param1_ & _param2_.
+The following function has two parameters, _param1_ & _param2_.
 ```js
 function testFun(param1, param2) {
   console.log(param1, param2);
 }
 ```
 
-We can then call the function and pass a string into each paramater as follows:
+We can then call the function and pass a string into each parameter as follows:
 ```js
 testFun("Hello", "World");
 // Output is "Hello World".
