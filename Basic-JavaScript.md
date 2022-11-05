@@ -445,3 +445,29 @@ function localFunc() {
 processed = processArg(7);
 
 ```
+
+# More Data Types:
+## Queues:
+Queues are abstract data structures. Just like in real life, items are added to the back of the queue and taken from the from.
+
+When we used the ```.pop()``` function we added items to the back of an array and when we used ```.shift()``` we removed items from the front of an array, just like a queue. 
+
+```js
+function func 1(arr, item) {
+  // Add an item to the queue.
+  arr.push(item);
+  // Remove item from the queue.
+  let firstEle = arr.shift();
+}
+```
+
+## Boolean:
+A boolean can either be _true_ or _false_. It can't be anything else. A boolean is like an on//off switch, where true is on and false is off. 
+
+**NB** Boolean values are never written with quotes.
+
+```js
+function welcomeToBooleans() {
+  return true; 
+}
+```
