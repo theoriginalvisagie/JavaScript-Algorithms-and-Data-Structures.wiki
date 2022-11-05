@@ -471,3 +471,174 @@ function welcomeToBooleans() {
   return true; 
 }
 ```
+
+# IF Statements:
+
+## Basic structure:
+```if``` statements are used to make decisions in code. The keyword ```if``` tells JavaScript to execute the code in the curly braces under certain conditions, defined in the parentheses. These conditions are known as Boolean conditions and they may only be true or false.
+
+When the condition evaluates to true, the program executes the statement inside the curly braces. When the Boolean condition evaluates to false, the statement inside the curly braces will not execute.
+
+```js
+function test (myCondition) {
+  if (myCondition) {
+    return "It was true";
+  }
+  return "It was false";
+}
+
+test(true); // Output is  "It was true".
+test(false); // Output is "It was false".
+```
+
+## Comparisons:
+
+JavaScript as many _comparison_ operators. All of them either return true or false.
+
+## Equality Operator:
+The most basic one is ```==```. The equality operator compares two values and returns true if they're equivalent or false if they are not. 
+```js
+function equalityTest(myVal) {
+  if (myVal == 10) {
+    return "Equal";
+  }
+  return "Not Equal";
+}
+```
+
+In order for JavaScript to compare different data types, it must convert on type to the other, this is known as **Coercion**. We can then do the following:
+```js
+1   ==  1  // true
+1   ==  2  // false
+1   == '1' // true
+"3" ==  3  // true
+```
+If we would like to do more strict comparisons, we use the _strict_ equality operator(===). The strict operator does not perform a type conversion, thus we can check if both the type and the value are the same.
+
+```js
+3 ===  3  // true
+3 === '3' // false
+```
+
+**Side Note!** we can determine the type of a vriable by using ```typeof()```. ex. ```typeof(3)```.
+
+## Inequality Operator:
+The inequality operator (!=) is the opposite of the equality operator. It means not equal and returns false where equality would return true and vice versa.
+
+```js
+1 !=  2    // true
+1 != "1"   // false
+1 != '1'   // false
+1 != true  // false
+0 != false // false
+```
+
+```js
+function inequalityTest(myVal) {
+  if (myVal != 10) {
+    return "Not Equal";
+  }
+  return "Equal";
+}
+```
+
+The strict inequality operator (!==) is the logical opposite of the strict equality operator. It means "Strictly Not Equal" and returns false where strict equality would return true and vice versa. 
+
+```js
+3 !==  3  // false
+3 !== '3' // true
+4 !==  3  // true
+```
+
+## Greater Than Operator:
+The greater than operator (>) compares the values of two numbers. If the number to the left is greater than the number to the right, it returns true. Otherwise, it returns false.
+
+```js
+5   >  3  // true
+7   > '3' // true
+2   >  3  // false
+'1' >  9  // false
+```
+```js
+function greaterThan(myVal) {
+  if (myVal > 10) {
+    return "Greater Than";
+  }
+  return "Not Greater Than";
+}
+```
+
+The greater than or equal to operator (>=) compares the values of two numbers. If the number to the left is greater than or equal to the number to the right, it returns true. Otherwise, it returns false.
+
+```js
+6   >=  6  // true
+7   >= '3' // true
+2   >=  3  // false
+'7' >=  9  // false
+```
+```js
+function greaterThanOrEqualTo(myVal) {
+  if (myVal >= 10) {
+    return "Greater Than Or Equal To";
+  }
+  return "Not Greater Than Or Equal To";
+}
+```
+
+## Less Than Operator:
+The less than operator (<) compares the values of two numbers. If the number to the left is less than the number to the right, it returns true. Otherwise, it returns false. Like the equality operator, the less than operator converts data types while comparing.
+
+```js
+2   < 5 // true
+'3' < 7 // true
+5   < 5 // false
+3   < 2 // false
+'8' < 4 // false
+```
+```js
+functionlessThan(myVal) {
+  if (myVal < 10) {
+    return "Less Than";
+  }
+  return "Not Less Than";
+}
+```
+
+The less than or equal to operator (<=) compares the values of two numbers. If the number to the left is less than or equal to the number to the right, it returns true. If the number on the left is greater than the number on the right, it returns false. Like the equality operator, the less than or equal to operator converts data types.
+
+```js
+4   <= 5 // true
+'7' <= 7 // true
+5   <= 5 // true
+3   <= 2 // false
+'8' <= 4 // false
+```
+```js
+functionlessThanOrEqualTo(myVal) {
+  if (myVal <= 10) {
+    return "Less Than Or Equal To";
+  }
+  return "Not Less Than Or Equal To";
+}
+```
+
+## Logical And Operator:
+Sometimes you will need to test more than one thing at a time. The logical and operator (&&) returns true if and only if the operands to the left and right of it are true.
+```js
+if (num > 5 && num < 10) {
+  return "Yes";
+}
+return "No";
+```
+
+## Logical Or Operator:
+
+The logical or operator ```(||)``` returns true if either of the operands is true. Otherwise, it returns false.
+
+The logical or operator is composed of two pipe symbols: ```(||)```. This can typically be found between your Backspace and Enter keys.
+```js
+if (num > 10 || num < 5) {
+  return "No";
+}
+return "Yes";
+```
