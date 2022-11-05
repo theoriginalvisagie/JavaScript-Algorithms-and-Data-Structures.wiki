@@ -36,7 +36,7 @@ JavaScript has 8 data types:
 8. object
 
 ## Variables:
-Variables allows us to store and manipulate data. We use a "label" to point to the data rather than using the data itself. Any of the 8 datatypes can be stored within a variable. 
+Variables allows us to store and manipulate data. We use a "label" to point to the data rather than using the data itself. Any of the 8 data types can be stored within a variable. 
 
 We create/declare a variable in the following way:
 ```js
@@ -74,7 +74,7 @@ In JavaScript all variables and functions are case sensitive, meaning that ```my
 
 Best practice is to write variable names using camelCasing. 
 
-A big issue with declaring a variable using "var" is that one can easly overwrite a previosly declared valriable. 
+A big issue with declaring a variable using "var" is that one can easily overwrite a previously declared variable. 
 ```js
 var name = "James";
 var name = "Susan";
@@ -186,7 +186,7 @@ const sampleStr = "Alan said, \"Peter is learning JavaScript\".";
 
 We use ```\"\"``` to escape a string. This means that JavaScript will encapsulate everything between the \"\" in quotes for us.
 
-You  can start and end a string in either single or double quotes, so long as the start quote and the end quote match. We might want to include quotes within a string or save a ```<a>``` with various attributes. The issue arises when you need to use the outermost quotes within the string. We arok around this by using the back slash(\).
+You  can start and end a string in either single or double quotes, so long as the start quote and the end quote match. We might want to include quotes within a string or save a ```<a>``` with various attributes. The issue arises when you need to use the outermost quotes within the string. We work around this by using the back slash(\).
 
 ```js
 const goodStr = 'Jake asks Finn, "Hey, let\'s go on an adventure?"'; 
@@ -340,18 +340,18 @@ To add data to the end of an array we use ```.push()```.
 const arr1 = [1, 2, 3];
 arr1.push(4); // Output of  [1, 2, 3, 4]
 
-const arr2 = ["Stimpson", "J", "cat"];
-arr2.push(["happy", "joy"]); // Output of  ["Stimpson", "J", "cat","happy", "joy"]
+const arr2 = ["Simpson", "J", "cat"];
+arr2.push(["happy", "joy"]); // Output of  ["Simpson", "J", "cat","happy", "joy"]
 ```
 
 We can also add elements to the start of an array by using ```.unshift()```.
 ```js
-const ourArray = ["Stimpson", "J", "cat"];
+const ourArray = ["Simpson", "J", "cat"];
 ourArray.unshift("Happy");
-// Output of  ["Happy","Stimpson", "J", "cat"]
+// Output of  ["Happy","Simpson", "J", "cat"]
 ```
 
-To remove data off of the end of an array we use ```.pop()```. We can strore this "popped" of value by assigning it to a variable.
+To remove data off of the end of an array we use ```.pop()```. We can store this "popped" of value by assigning it to a variable.
 ```js
 const threeArr = [1, 4, 6];
 const oneDown = threeArr.pop();
@@ -361,14 +361,14 @@ console.log(threeArr); // Output of [1, 4]
 
 If we want to remove the first element of an array we use ```.shift()```.
 ```js
-const ourArray = ["Stimpson", "J", ["cat"]];
-const removedFromOurArray = ourArray.shift(); // Output of "Stimpson"
+const ourArray = ["Simpson", "J", ["cat"]];
+const removedFromOurArray = ourArray.shift(); // Output of "Simpson"
 ```
 
 # Functions:
 
 ## Define a function:
-We can divide our code into reusables blocks called functions. Below is an example of one:
+We can divide our code into reusable blocks called functions. Below is an example of one:
 ```js
 function helloWord() {
   console.log("Hello World");
@@ -520,7 +520,7 @@ If we would like to do more strict comparisons, we use the _strict_ equality ope
 3 === '3' // false
 ```
 
-**Side Note!** we can determine the type of a vriable by using ```typeof()```. ex. ```typeof(3)```.
+**Side Note!** we can determine the type of a variable by using ```typeof()```. ex. ```typeof(3)```.
 
 ## Inequality Operator:
 The inequality operator (!=) is the opposite of the equality operator. It means not equal and returns false where equality would return true and vice versa.
