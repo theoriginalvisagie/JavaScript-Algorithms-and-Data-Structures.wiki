@@ -404,3 +404,44 @@ function plusThree(num) {
 const answer = plusThree(5);
 // Output of 8.
 ```
+
+# Global Scope:
+
+Scope refers to the visibility of variables. Variables that are defined outside of a function have a _Global_ scope, in other words they are accessible by all the functions. Variables defined within a function can only be accessed by that function.
+
+```js
+let myGlobal = 10
+
+function fun1(){
+  console.log(myGlobal);
+}
+```
+
+It is possible to have both local and global variables with the same name. When you do this, the local variable takes precedence over the global variable.
+
+```js
+const someVar = "Hat";
+
+function myFun() {
+  const someVar = "Head";
+  return someVar; // Output will be "Head".
+}
+```
+
+We can include the ```return``` statement within a function, but it is not required. WHen we call a function that doesn't have the _return_ statement we get a returned value of _undefined_.
+
+We can assign a returned value from a function to a local or global variable. Below are examples of both.
+```js
+let processed = 0;
+
+function processArg(num) {
+  return (num + 3) / 5;
+}
+
+function localFunc() {
+  let processed = processArg(7);
+}
+
+processed = processArg(7);
+
+```
