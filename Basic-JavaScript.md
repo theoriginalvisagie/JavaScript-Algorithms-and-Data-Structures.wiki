@@ -764,3 +764,32 @@ switch (val) {
 
 # Some more IF/ELSE statements:
 
+Sometimes we use if/else statements as follows:
+```js
+function isEqual(a, b) {
+  if (a === b) {
+    return true;
+  } else {
+    return false;
+  }
+}
+```
+
+There is a better way to do it. Since === returns true or false, we can return the result of the comparison:
+```js
+function isEqual(a, b) {
+  return a === b;
+}
+```
+
+When a return statement is reached, the execution of the current function stops and control returns to the calling location.
+```js
+function myFun() {
+  console.log("Hello");
+  return "World";
+  console.log("byebye")
+}
+myFun();
+```
+
+The above will display the string Hello in the console, and return the string World. The string byebye will never display in the console, because the function exits at the return statement.
