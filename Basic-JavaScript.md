@@ -642,3 +642,75 @@ if (num > 10 || num < 5) {
 }
 return "Yes";
 ```
+
+## ELSE Statements:
+
+With _else_ statements we can further expand our code to compensate for conditions where the "if" was not true.
+
+```js
+if (num > 10) {
+  return "Bigger than 10";
+} else {
+  return "10 or Less";
+}
+```
+
+We can further expand this by adding _else if()_ to our code.
+
+```js
+if (num > 15) {
+  return "Bigger than 15";
+} else if (num < 5) {
+  return "Smaller than 5";
+} else {
+  return "Between 5 and 15";
+}
+```
+
+## Logical order If Else Statements:
+
+Order is important in if, else if statements.
+
+The function is executed from top to bottom so you will want to be careful of what statement comes first.
+
+If we consider the following two statements:
+```js
+function foo(x) {
+  if (x < 1) {
+    return "Less than one";
+  } else if (x < 2) {
+    return "Less than two";
+  } else {
+    return "Greater than or equal to two";
+  }
+}
+```
+```js
+function bar(x) {
+  if (x < 2) {
+    return "Less than two";
+  } else if (x < 1) {
+    return "Less than one";
+  } else {
+    return "Greater than or equal to two";
+  }
+}
+```
+
+foo(0) will return the string Less than one, and bar(0) will return the string Less than two.
+
+## Chaining IF ELSE statements:
+
+if/else statements can be chained together for complex logic. Here is pseudocode of multiple chained if / else if statements:
+```js
+if (condition1) {
+  statement1
+} else if (condition2) {
+  statement2
+} else if (condition3) {
+  statement3
+. . .
+} else {
+  statementN
+}
+```
