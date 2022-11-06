@@ -365,3 +365,46 @@ JavaScript started with a small role to play on an otherwise mostly HTML web. To
 ```html
 <script type="module" src="filename.js"></script>
 ```
+
+A script that uses this module type can now use the import and export features.
+
+## Exporting Methods:
+
+Let's imagine we have a file called math.js. Within this file are a couple of methods we would like to use in other files. We need to export these methods in order for us to use them.
+```js
+// math.js
+
+// First Way:
+export const add = (x,y) => {return x + y;}
+
+// Second Way
+const add = (x,y) => {return x + y;}
+export {add};
+```
+
+We can export multiple methods by repeating the above or we can simplify it to the following:
+```js
+export {add, subtract};
+```
+
+## Importing Methods:
+import allows you to choose which parts of a file or module to load. In the heading above, the examples exported add from the math.js file. Here's how you can import it to use in another file:
+```js
+import {add} from './math.js';
+```
+
+We can import more than one method that get created in the same external file as follows:
+```js
+import {add,subtract} from './math.js';
+```
+
+If you want to import everything within a specific file, we can do it as follows:
+```js
+import * as myMathModule from './math.js';
+```
+
+The above will create an object called "myMathModule". We can then access the methods just like we would access the properties of an object.
+```js
+myMathModule.add(2,3);
+myMathModule.subtract(5,3);
+```
