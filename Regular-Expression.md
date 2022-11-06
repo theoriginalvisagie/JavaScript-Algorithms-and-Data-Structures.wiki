@@ -64,13 +64,73 @@ We append the ```.``` character to start/end of our regex string, before the las
 ```js
 let humStr = "I'll hum a song";
 let hugStr = "Bear hug";
-// words that start with "hu".
+// Words that start with "hu".
 let huRegex = /hu./;
 huRegex.test(humStr);
 huRegex.test(hugStr);
 
 let exampleStr = "Let's have fun with regular expressions!";
-// words that end with "un".
+// Words that end with "un".
 let unRegex = /.un/;
 let result = unRegex.test(exampleStr);
 ```
+
+# Multiple Possibilities:
+You can search for a literal pattern with some flexibility with character classes. Character classes allow you to define a group of characters you wish to match by placing them inside square (```[``` and ```]```) brackets.
+```js
+let bigStr = "big";
+let bagStr = "bag";
+let bugStr = "bug";
+let bogStr = "bog";
+// Here we are looking for words that start with "b" and end with "g", but contain one of the following, a,i,u.
+let bgRegex = /b[aiu]g/;
+bigStr.match(bgRegex);
+bagStr.match(bgRegex);
+bugStr.match(bgRegex);
+bogStr.match(bgRegex);
+```
+
+If we are looking for multiple characters that follow one another within the alphabet, we can shorten our regex as follows:
+```js
+let catStr = "cat";
+let batStr = "bat";
+let matStr = "mat";
+// The below line looks for all characters from "a" to "e".
+let bgRegex = /[a-e]at/;
+catStr.match(bgRegex);
+batStr.match(bgRegex);
+matStr.match(bgRegex);
+```
+
+We can expand our regex further to include numbers:
+
+```js
+let jennyStr = "Jenny8675309";
+let myRegex = /[a-z0-9]/ig;
+jennyStr.match(myRegex);
+```
+The above looks for characters from "a" to "z" and 0 to 9 ignoring case and looking for more than one matches.
+
+# Characters: 
+
+Match Single Characters Not Specified
+Match Characters that Occur One or More Times
+Match Characters that Occur Zero or More Times
+Find Characters with Lazy Matching
+
+# Patterns:
+Match Beginning String Patterns
+Match Ending String Patterns
+
+# Letters And Numbers:
+Match All Letters and Numbers
+Match Everything But Letters and Numbers
+Match All Numbers
+Match All Non-Numbers
+
+# Restriction:
+Restrict Possible Usernames
+
+# Whitespace:
+Match Whitespace
+Match Non-Whitespace Characters
