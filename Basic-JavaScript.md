@@ -1121,3 +1121,43 @@ However, notice that multiply(arr, n) == multiply(arr, n - 1) * arr[n - 1]. That
   }
 ```
 The recursive version of multiply breaks down like this. In the base case, where n <= 0, it returns 1. For larger values of n, it calls itself, but with n - 1. That function call is evaluated in the same way, calling multiply again until n <= 0. At this point, all the functions can return and the original multiply returns the answer.
+
+# Math Functions:
+## Math.random():
+Random numbers are useful for creating random behavior.
+
+JavaScript has a ```Math.random()``` function that generates a random decimal number between 0 (inclusive) and 1 (exclusive). Thus ```Math.random()``` can return a 0 but never return a 1.
+
+```js
+function randomFraction() {
+  return Math.random();
+}
+```
+
+## Math.floor():
+The ```Math.floor()``` function rounds the value down to the nearest whole number.
+
+```js
+function floorFraction() {
+  let value = 2.4;
+  return Math.floor(value);
+  // Output of 2.
+}
+```
+
+# paseInt:
+The parseInt() function parses a string and returns an integer. Here's an example:
+```js
+const a = parseInt("007");
+// Output is 7.
+```
+
+The parseInt() function parses a string and returns an integer. It takes a second argument for the radix, which specifies the base of the number in the string. The radix can be an integer between 2 and 36.
+```js
+const a = parseInt("11", 2);
+// Output is 3 as "11" is the binary equivalent of 3.
+```
+
+The radix variable says that 11 is in the binary system, or base 2. This example converts the string 11 to an integer 3.
+
+In other words, the string that you pass is the **binary** equivalent of the integer.
