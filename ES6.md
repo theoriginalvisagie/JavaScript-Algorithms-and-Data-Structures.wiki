@@ -447,5 +447,20 @@ const myPromise = new Promise((resolve, reject) => {
 
 myPromise.then(result => {
     console.log(result);
-})
+});
+```
+
+catch is the method used when your promise has been rejected. It is executed immediately after a promise's reject method is called.
+```js
+const myPromise = new Promise((resolve, reject) => {
+  if(//condition here) {
+    resolve("Promise was fulfilled");
+  } else {
+    reject("Promise was rejected");
+  }
+});
+
+myPromise.catch(result => {
+    console.log(result);
+});
 ```
