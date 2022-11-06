@@ -242,3 +242,126 @@ This effectively destructures the object sent into the function. This can also b
 ```js
 const profileUpdate = ({ name, age, nationality, location }) => {}
 ```
+
+# Template Literals:
+
+A new feature of ES6 is the template literal. This is a special type of string that makes creating complex strings easier.
+
+Template literals allow you to create multi-line strings and to use string interpolation features to create strings.
+
+```js
+const person = {
+  name: "Zodiac Hasbro",
+  age: 56
+};
+
+const greeting = `Hello, my name is ${person.name}!
+I am ${person.age} years old.`;
+
+console.log(greeting);
+```
+There are a few things going on in the above block of code:
+
+1. The above code uses backticks(```\````) not quotes.
+2. The output is on more than one line both in the code and the console.
+3. The ```${variable}``` is a placeholder. This eliminates the need for concatenation.
+
+# Defining object literals:
+
+Let's look at the following:
+```js
+const getMousePosition = (x, y) => ({
+  x: x,
+  y: y
+});
+```
+
+ES6 helps us to reduce the redundancy of writing ```x:x```. We can rewrite the code as below:
+```js
+const getMousePosition = (x,y) => ({x,y});
+```
+
+# Declarative Functions:
+
+When defining functions within objects in ES5, we have to use the keyword function. With ES6, you can remove the function keyword and colon altogether when defining functions in objects. Here's an example of this syntax:
+```js
+const person = {
+  name: "Taylor",
+  sayHello() {
+    return `Hello! My name is ${this.name}.`;
+  }
+};
+```
+
+# Classes:
+ES6 provides a new syntax to create objects, using the class keyword.
+
+It should be noted that the class syntax is just syntax, and not a full-fledged class-based implementation of an object-oriented paradigm, unlike in languages such as Java, Python, Ruby, etc.
+
+In ES6, a class declaration has a constructor method that is invoked with the new keyword. If the constructor method is not explicitly defined, then it is implicitly defined with no arguments.
+
+```js
+// Explicit constructor
+class SpaceShuttle {
+  constructor(targetPlanet) {
+    this.targetPlanet = targetPlanet;
+  }
+  takeOff() {
+    console.log("To " + this.targetPlanet + "!");
+  }
+}
+
+// Implicit constructor 
+class Rocket {
+  launch() {
+    console.log("To the moon!");
+  }
+}
+
+const zeus = new SpaceShuttle('Jupiter');
+// prints To Jupiter! in console
+zeus.takeOff();
+
+const atlas = new Rocket();
+// prints To the moon! in console
+atlas.launch();
+```
+
+**NB** UpperCamelCase should be used by convention for ES6 class names, as in SpaceShuttle used above.
+
+## Getters and Setters:
+
+We can get the values from an object and set those values by using _Getters_ and _Setters_.
+- Getters: Used to return the value of an object's private variables.
+- Setters: Used to modify the objects private variables.
+
+```js
+class Book{
+    constructor(author){
+        this._author = author;
+    }
+
+    //getter
+    get writer(){
+        return this._author;
+    }
+
+    //setter
+    set writer(updateAuthor){
+        this._author = updateAuthor;
+    }
+}
+
+const novel = new Book("Dale Carnegie");
+console.log(novel.writer);
+novel.writer = 'newAuthor';
+console.log(novel.writer);
+```
+
+# Scripts:
+
+JavaScript started with a small role to play on an otherwise mostly HTML web. Today, it’s huge, and some websites are built almost entirely with JavaScript. In order to make JavaScript more modular, clean, and maintainable; ES6 introduced a way to easily share code among JavaScript files. This involves exporting parts of a file for use in one or more other files, and importing the parts you need, where you need them. In order to take advantage of this functionality, you need to create a script in your HTML document with a type of module. 
+
+```html
+<script type="module" src="filename.js"></script>
+```
