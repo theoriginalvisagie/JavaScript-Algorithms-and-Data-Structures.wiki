@@ -135,3 +135,68 @@ console.log(howMany(0, 1, 2));
 console.log(howMany("string", null, [1, 2, 3], { }));
 // Output is You have passed 4 arguments.
 ```
+
+# Spread operator:
+The spread operator allows us to expand arrays and other expressions in places where multiple parameters or elements are expected.
+```js
+const arr = [6, 89, 3, 45];
+const maximus = Math.max(...arr);
+```
+
+```...arr``` returns an unpacked array or _spread_ array. 
+
+# Destructuring assignment:
+This is special syntax introduced in ES6, for neatly assigning values taken directly from an object.
+
+In ES5 we would've done the following:
+```js
+const user = {
+    name: "John Doe",
+    age: 34
+}
+
+const name = user.name;
+const age = user.age;
+```
+
+This can all be simplified with ES6:
+```js
+const user = {
+    name: "John Doe",
+    age: 34
+}
+
+const {name, age} = user;
+```
+
+## Assigning Variables:
+Destructuring allows you to assign a new variable name when extracting values. You can do this by putting the new name after a colon when assigning the value.
+
+```js
+const user = { 
+    name: 'John Doe', 
+    age: 34 
+};
+
+const { name: userName, age: userAge } = user;
+```
+
+Here we assign ```userName``` the value of ```user.name``` and the same for ```userAge```.
+
+## Assigning Variables from Nested Objects:
+
+We can use the same method as above to assign variables from nested objects:
+```js
+const user = {
+    johnDoe{
+        age:34,
+        email: "john@doe.com"
+    }
+};
+
+const {johnDoe: {age, email}} = user;
+// Here age and email will have the same values as the objects age and email.
+
+const {johnDoe: {age:userAge, email:userEmail}} = user;
+// Here the new variables are named "userAge" and "userEmail" and the will be assigned as in the above line.
+
