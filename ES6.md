@@ -228,3 +228,17 @@ console.log(a, b);
 console.log(arr);
 ```
 
+## Destructuring to pass objects as parameters:
+In some cases, you can destructure the object in a function argument itself.
+
+Let's have a look at the below:
+```js
+const profileUpdate = (profileData) => {
+  const { name, age, nationality, location } = profileData;
+}
+```
+
+This effectively destructures the object sent into the function. This can also be done in-place:
+```js
+const profileUpdate = ({ name, age, nationality, location }) => {}
+```
