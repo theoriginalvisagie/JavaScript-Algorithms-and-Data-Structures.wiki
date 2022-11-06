@@ -408,3 +408,44 @@ The above will create an object called "myMathModule". We can then access the me
 myMathModule.add(2,3);
 myMathModule.subtract(5,3);
 ```
+
+# Promises:
+We use promises to make a promise to do something, usually asynchronously. When the task completes, you either fulfill your promise or fail to do so.
+
+Promise is a constructor function, so you need to use the new keyword to create one. It takes a function, as its argument, with two parameters - resolve and reject. These are methods used to determine the outcome of the promise. The syntax looks like this:
+```js
+const myPromise = new Promise((resolve, reject) => {
+
+});
+```
+
+There are three states to a promise:
+1. ```pending```: A promise stays in this state until it is completed.
+2. ```fulfilled```: This is when a promise is done i.e. ```resolve```.
+3. ```rejected```: This is when a promise fails i.e. ```reject```.
+
+```js
+const myPromise = new Promise((resolve, reject) => {
+  if(//condition here) {
+    resolve("Promise was fulfilled");
+  } else {
+    reject("Promise was rejected");
+  }
+});
+```
+
+Promises are most useful when you have a process that takes an unknown amount of time in your code (i.e. something asynchronous), often a server request. When you make a server request it takes some amount of time, and after it completes you usually want to do something with the response from the server. This can be achieved by using the then method. The then method is executed immediately after your promise is fulfilled with resolve. Here’s an example:
+
+```js
+const myPromise = new Promise((resolve, reject) => {
+  if(//condition here) {
+    resolve("Promise was fulfilled");
+  } else {
+    reject("Promise was rejected");
+  }
+});
+
+myPromise.then(result => {
+    console.log(result);
+})
+```
