@@ -1052,7 +1052,7 @@ for (let i = 1; i <= 9; i+=2) {
 In the above example we are pushing all the ODD numbers between 1 and 9 into
 ```myArray``` by incrementing ```i``` with 2 instead of 1.
 
-We can also count backwards with a for loop. We just need to make sure our _initialization statement_ is greater than 0 and our _final expression_ is ```i--`` OR ```i-=```.
+We can also count backwards with a for loop. We just need to make sure our _initialization statement_ is greater than 0 and our _final expression_ is ```i--``` OR ```i-=```.
 ```js
 const ourArray = [];
 
