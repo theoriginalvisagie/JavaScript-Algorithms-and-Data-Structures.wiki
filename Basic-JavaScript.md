@@ -1161,3 +1161,56 @@ const a = parseInt("11", 2);
 The radix variable says that 11 is in the binary system, or base 2. This example converts the string 11 to an integer 3.
 
 In other words, the string that you pass is the **binary** equivalent of the integer.
+
+# The Ternary Operator:
+
+The _conditional operator_, also called the _ternary operator_, can be used as a one line if-else expression.
+
+The syntax is ```a ? b : c```.
+ - a: The condition.
+ - b: The code to run if condition is true.
+ - c: The code to run if condition is false.
+
+We can thus take the following if statement:
+```js
+function findGreater(a, b) {
+  if(a > b) {
+    return "a is greater";
+  }
+  else {
+    return "b is greater or equal";
+  }
+}
+```
+And change it to this:
+```js
+function findGreater(a, b) {
+  return a > b ? "a is greater" : "b is greater or equal";
+}
+```
+
+## Multiple Ternary Operators:
+
+The following function uses if, else if, and else statements to check multiple conditions:
+```js
+function findGreaterOrEqual(a, b) {
+  if (a === b) {
+    return "a and b are equal";
+  }
+  else if (a > b) {
+    return "a is greater";
+  }
+  else {
+    return "b is greater";
+  }
+}
+```
+
+We can rewrite it as follows:
+```js
+function findGreaterOrEqual(a, b) {
+  return (a === b) ? "a and b are equal" 
+    : (a > b) ? "a is greater" 
+    : "b is greater";
+}
+```
