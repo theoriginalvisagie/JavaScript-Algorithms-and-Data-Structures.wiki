@@ -199,4 +199,32 @@ const {johnDoe: {age, email}} = user;
 
 const {johnDoe: {age:userAge, email:userEmail}} = user;
 // Here the new variables are named "userAge" and "userEmail" and the will be assigned as in the above line.
+```
+
+## Assigning Variables from Arrays:
+One key difference between the spread operator and array destructuring is that the spread operator unpacks all contents of an array into a comma-separated list. Consequently, you cannot pick or choose which elements you want to assign to variables.
+
+```js
+const [a, b] = [1, 2, 3, 4, 5, 6];
+console.log(a, b);
+// Output will be 1,2.
+```
+
+We can access the value at a specific index by using commas to get to that index.
+```js
+const [a, b,,,c] = [1, 2, 3, 4, 5, 6];
+console.log(a, b, c);
+// Output is 1,2,5.
+```
+
+In the above example, a is index 0, b is index 1 and then each consecutive comma is the next index, that means that the first to third commas will be indexes 2 and three with the third comma, just before ```c``` will be index 4 which is the value of 5.
+
+## Destructuring & Rest Parameter:
+
+In some situations involving array destructuring, we might want to collect the rest of the elements into a separate array.
+```js
+const [a, b, ...arr] = [1, 2, 3, 4, 5, 7];
+console.log(a, b);
+console.log(arr);
+```
 
