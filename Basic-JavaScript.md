@@ -26,7 +26,7 @@ It is good practice to write comments as you code to clarify what your code does
 ## Data Types:
 JavaScript has 8 data types:
 
-1. undifined
+1. undefined
 2. null
 3. boolean
 4. string
@@ -1005,3 +1005,98 @@ const ourPets = [
 ourPets[0].names[1];
 ourPets[1].names[0];
 ```
+
+# Loops:
+You can run the same code multiple times by using a loop. This makes it easier for us as developers as we only have to write one small block of code te perform the same function multiple times.
+
+## While Loops:
+The first type of loop we will learn is called a while loop because it runs while a specified condition is true and stops once that condition is no longer true.
+
+```js
+const ourArray = [];
+let i = 0;
+
+while (i < 5) {
+  ourArray.push(i);
+  i++;
+}
+```
+
+## For Loops:
+The most common type of JavaScript loop is called a for loop because it runs for a specific number of times.
+
+For loops are declared with three optional expressions separated by semicolons ```for (a; b; c)```: 
+ - a: initialization statement
+ - b: condition statement
+ - c: final expression
+
+In the following example we initialize with ```i = 0``` and iterate while our condition ```i < 5``` is true. We'll increment i by 1 in each loop iteration with ```i++``` as our final expression.
+
+```js
+const ourArray = [];
+
+for (let i = 0; i < 5; i++) {
+  ourArray.push(i);
+}
+```
+
+We can change the _final expression_ to "skip" counts i.e.
+```js
+const myArray = [];
+
+for (let i = 1; i <= 9; i+=2) {
+  myArray.push(i);
+}
+```
+
+In the above example we are pushing all the ODD numbers between 1 and 9 into
+```myArray``` by incrementing ```i``` with 2 instead of 1.
+
+We can also count backwards with a for loop. We just need to make sure our _initialization statement_ is greater than 0 and our _final expression_ is ```i--`` OR ```i-=```.
+```js
+const ourArray = [];
+
+for (let i = 10; i > 0; i -= 2) {
+  ourArray.push(i);
+}
+```
+
+### For loops and arrays:
+A common task in JavaScript is to iterate through the contents of an array. One way to do that is with a for loop. This code will output each element of the array arr to the console:
+
+```js
+const arr = [10, 9, 8, 7, 6];
+
+for (let i = 0; i < arr.length; i++) {
+   console.log(arr[i]);
+}
+```
+
+### Nesting For Loops:
+If you have a multi-dimensional array, you can use the same logic as the prior waypoint to loop through both the array and any sub-arrays. Here is an example.
+
+```js
+const arr = [
+  [1, 2], [3, 4], [5, 6]
+];
+
+for (let i = 0; i < arr.length; i++) {
+  for (let j = 0; j < arr[i].length; j++) {
+    console.log(arr[i][j]);
+  }
+}
+```
+
+## Do...While Loops:
+The next type of loop you will learn is called a do...while loop. It is called a do...while loop because it will first do one pass of the code inside the loop no matter what, and then continue to run the loop while the specified condition evaluates to true.
+```js
+const ourArray = [];
+let i = 0;
+
+do {
+  ourArray.push(i);
+  i++;
+} while (i < 5);
+```
+
+# Recursion:
