@@ -112,12 +112,52 @@ jennyStr.match(myRegex);
 The above looks for characters from "a" to "z" and 0 to 9 ignoring case and looking for more than one matches.
 
 # Characters: 
+So far, you have created a set of characters that you want to match, but you could also create a set of characters that you do not want to match. These types of character sets are called _negated character_ sets.
 
-Match Single Characters Not Specified
-Match Characters that Occur One or More Times
-Match Characters that Occur Zero or More Times
-Find Characters with Lazy Matching
+## Match Single Characters That Aren't Specified:
 
+To create a negated character set, you place a caret character (^) after the opening bracket and before the characters you do not want to match, i.e. ```/[^aeiou]gi```.
+```js
+let quoteSample = "3 blind mice.";
+let myRegex = /[^aeiou0-9]/gi; // Matches all that aren't vowels or numbers.
+let result = quoteSample.match(myRegex); 
+```
+
+## Match Characters that Occur One or More Times:
+Sometimes, you need to match a character (or group of characters) that appears one or more times in a row. This means it occurs at least once, and may be repeated.
+
+You can use the ```+``` character to check if that is the case. Remember, the character or pattern has to be present consecutively. That is, the character has to repeat one after the other.
+
+For example, ```/a+/g``` would find one match in abc and return ```["a"]```. Because of the +, it would also find a single match in "aabc" and return ```["aa"]```.
+```js
+let difficultSpelling = "Mississippi";
+let myRegex = /s+/gi; 
+let result = difficultSpelling.match(myRegex);
+```
+
+## Match Characters that Occur Zero or More Times:
+There's also an option that matches characters that occur zero or more times.
+
+The character to do this is the asterisk or star: ```*```.
+```js
+let soccerWord = "gooooooooal!";
+let gPhrase = "gut feeling";
+let oPhrase = "over the moon";
+let goRegex = /go*/;
+soccerWord.match(goRegex);
+gPhrase.match(goRegex);
+oPhrase.match(goRegex);
+```
+In order, the three match calls would return the values ```["goooooooo"]```, ```["g"]```, and null.
+
+## Lazy Matching:
+A lazy match finds the smallest possible part of the string that satisfies the regex pattern.
+You can use the ? character to change it to lazy matching. "titanic" matched against the regex of ```/t[a-z]*?i/``` returns ```["ti"]```.
+```js
+let text = "<h1>Winter is coming</h1>";
+let myRegex = /<.*?>/; 
+let result = text.match(myRegex);
+```
 # Patterns:
 Match Beginning String Patterns
 Match Ending String Patterns
