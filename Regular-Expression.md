@@ -355,3 +355,11 @@ let repeatRegex = /(\w+) \1 \1/;
 repeatRegex.test(repeatStr);
 repeatStr.match(repeatRegex); 
 ```
+
+# Search And Replace:
+You can search and replace text in a string using .replace() on a string. The inputs for .replace() is first the regex pattern you want to search for. The second parameter is the string to replace the match or a function to do something.
+```js
+let wrongText = "The sky is silver.";
+let silverRegex = /silver/;
+wrongText.replace(silverRegex, "blue");
+```
