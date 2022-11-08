@@ -167,7 +167,7 @@ We used the caret character ```^``` to find things that would not match, i.e. ``
 let firstString = "Ricky is first and can be found.";
 let firstRegex = /^Ricky/;
 firstRegex.test(firstString);
-````
+```
 
 ## Match Ending String Patterns:
 You can search the end of strings using the dollar sign character $ at the end of the regex.
