@@ -226,8 +226,34 @@ let result = movieName.match(noNumRegex).length;
 ```
 
 # Restriction:
-Restrict Possible Usernames
+Usernames are used everywhere on the internet. They are what give users a unique identity on their favorite sites.
+
+You need to check all the usernames in a database. Here are some simple rules that users have to follow when creating their username.
+1. Usernames can only use alpha-numeric characters.
+2. The only numbers in the username have to be at the end. There can be zero or more of them at the end. Username cannot start with the number.
+3. Username letters can be lowercase and uppercase.
+4. Usernames have to be at least two characters long. A two-character username can only use alphabet letters as characters.
+```js
+let username = "JackOfAllTrades";
+let userCheck = /^[a-z][a-z]+\d*$|^[a-z]\d\d+$/i;
+let result = userCheck.test(username);
+console.log(result)
+```
 
 # Whitespace:
-Match Whitespace
-Match Non-Whitespace Characters
+You can also match the whitespace or spaces between letters.
+## Match Whitespace:
+You can search for whitespace using \s, which is a lowercase s. This pattern not only matches whitespace, but also carriage return, tab, form feed, and new line characters.
+```js
+let whiteSpace = "Whitespace. Whitespace everywhere!"
+let spaceRegex = /\s/g;
+whiteSpace.match(spaceRegex);
+```
+
+## Match Non-Whitespace Characters:
+Search for non-whitespace using \S, which is an uppercase s. This pattern will not match whitespace, carriage return, tab, form feed, and new line characters.
+```js
+let whiteSpace = "Whitespace. Whitespace everywhere!"
+let nonSpaceRegex = /\S/g;
+whiteSpace.match(nonSpaceRegex).length;
+``` 
