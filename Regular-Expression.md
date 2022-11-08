@@ -257,3 +257,101 @@ let whiteSpace = "Whitespace. Whitespace everywhere!"
 let nonSpaceRegex = /\S/g;
 whiteSpace.match(nonSpaceRegex).length;
 ``` 
+
+# Upper and Lower Number of Matches:
+## Specify Upper and Lower Number of Matches:
+
+You can specify the lower and upper number of patterns with _quantity specifiers_. Quantity specifiers are used with curly brackets (```{``` and ```}```). You put two numbers between the curly brackets - for the lower and upper number of patterns.
+
+For example, to match only the letter a appearing between 3 and 5 times in the string ah, your regex would be ```/a{3,5}h/````.
+
+```js
+let A4 = "aaaah";
+let A2 = "aah";
+let multipleA = /a{3,5}h/;
+multipleA.test(A4);
+multipleA.test(A2);
+```
+
+## Specify Only the Lower Number of Matches:
+To only specify the lower number of patterns, keep the first number followed by a comma.
+
+For example, to match only the string hah with the letter a appearing at least 3 times, your regex would be ```/ha{3,}h/```.
+```js
+let A4 = "haaaah";
+let A2 = "haah";
+let A100 = "h" + "a".repeat(100) + "h";
+let multipleA = /ha{3,}h/;
+multipleA.test(A4);
+multipleA.test(A2);
+multipleA.test(A100);
+```
+
+## Specify Exact Number of Matches: 
+To specify a certain number of patterns, just have that one number between the curly brackets.
+
+For example, to match only the word hah with the letter a 3 times, your regex would be ```/ha{3}h/```.
+```js
+let A4 = "haaaah";
+let A3 = "haaah";
+let A100 = "h" + "a".repeat(100) + "h";
+let multipleHA = /ha{3}h/;
+multipleHA.test(A4);
+multipleHA.test(A3);
+multipleHA.test(A100);
+```
+
+# Check for All or None:
+Sometimes the patterns you want to search for may have parts of it that may or may not exist. However, it may be important to check for them nonetheless.
+
+You can specify the possible existence of an element with a question mark, ```?```. This checks for zero or one of the preceding element.
+```js
+let american = "color";
+let british = "colour";
+let rainbowRegex= /colou?r/;
+rainbowRegex.test(american);
+rainbowRegex.test(british);
+```
+
+# Lookaheads:
+Lookaheads are patterns that tell JavaScript to look-ahead in your string to check for patterns further along. This can be useful when you want to search for multiple patterns over the same string.
+
+There are two kinds of lookaheads: _positive_ lookahead and _negative_ lookahead.
+
+## Positive Lookahead:
+A positive lookahead will look to make sure the element in the search pattern is there, but won't actually match it. A positive lookahead is used as (```?=...```) where the ```...``` is the required part that is not matched.
+```js
+let quit = "qu";
+let quRegex= /q(?=u)/;
+quit.match(quRegex);
+```
+
+## Negative Lookahead:
+A negative lookahead will look to make sure the element in the search pattern is not there. A negative lookahead is used as (```?!...```) where the ```...``` is the pattern that you do not want to be there. The rest of the pattern is returned if the negative lookahead part is not present.
+```js
+let noquit = "qt";
+let qRegex = /q(?!u)/;
+noquit.match(qRegex);
+```
+
+# Groups Of Characters:
+Sometimes we want to check for groups of characters using a Regular Expression and to achieve that we use parentheses ```()```.
+
+If you want to find either Penguin or Pumpkin in a string, you can use the following Regular Expression: ```/P(engu|umpk)in/g```.
+```js
+let testStr = "Pumpkin";
+let testRegex = /P(engu|umpk)in/;
+testRegex.test(testStr);
+```
+
+# Capture Groups:
+Capture groups can be used to find repeated substrings.
+
+Capture groups are constructed by enclosing the regex pattern to be captured in parentheses. In this case, the goal is to capture a word consisting of alphanumeric characters so the capture group will be \w+ enclosed by parentheses: ```/(\w+)/```.
+
+The substring matched by the group is saved to a temporary "variable", which can be accessed within the same regex using a backslash and the number of the capture group (e.g. ```\1```). Capture groups are automatically numbered by the position of their opening parentheses (left to right), starting at 1.
+```js
+let repeatRegex = /(\w+) \1 \1/;
+repeatRegex.test(repeatStr);
+repeatStr.match(repeatRegex); 
+```
