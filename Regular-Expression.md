@@ -300,7 +300,6 @@ multipleHA.test(A4);
 multipleHA.test(A3);
 multipleHA.test(A100);
 ```
-
 # Check for All or None:
 Sometimes the patterns you want to search for may have parts of it that may or may not exist. However, it may be important to check for them nonetheless.
 
