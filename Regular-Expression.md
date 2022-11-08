@@ -159,8 +159,23 @@ let myRegex = /<.*?>/;
 let result = text.match(myRegex);
 ```
 # Patterns:
-Match Beginning String Patterns
-Match Ending String Patterns
+We can also look for patterns in specific positions in a string.
+
+## Match Beginning String Patterns:
+We used the caret character ```^``` to find things that would not match, i.e. ```[^aeoui]```. This time around if we remove the brackets and place the caret character at the start of the string we look for a match at the starting position of that string.
+```js
+let firstString = "Ricky is first and can be found.";
+let firstRegex = /^Ricky/;
+firstRegex.test(firstString);
+````
+
+## Match Ending String Patterns:
+You can search the end of strings using the dollar sign character $ at the end of the regex.
+```js
+let theEnding = "This is a never ending story";
+let storyRegex = /story$/;
+storyRegex.test(theEnding);
+```
 
 # Letters And Numbers:
 Match All Letters and Numbers
