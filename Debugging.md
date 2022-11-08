@@ -13,3 +13,44 @@ You can find Developer tools in your Chrome's menu or Web Console in Firefox's m
 You can also press the ```f12``` key and it'll bring up the console for you:
 
 ![Screenshot 2022-11-08 135914](https://user-images.githubusercontent.com/67701001/200558447-46ffb824-8e43-41e9-8fcf-70dd96caee82.jpg)
+
+To print stuff to your console, you will use the ```console.log()``` method:
+```js
+console.log('Hello world!');
+```
+
+Sometimes we run into issues, because our data types are incorrect. TO verify what data types you are using you can use the ```typeof()``` method:
+```js
+console.log(typeof ""); // String
+console.log(typeof 0); // Number
+console.log(typeof []); // Object
+console.log(typeof {}); // Object
+```
+
+Transposed, missing, or mis-capitalized characters in a variable or function name will have the browser looking for an object that doesn't exist - and complain in the form of a reference error. JavaScript variable and function names are case-sensitive.
+
+Another syntax error to be aware of is that all opening parentheses, brackets, curly braces, and quotes have a closing pair. Forgetting a piece tends to happen when you're editing existing code and inserting items with one of the pair types. Also, take care when nesting code blocks into others, such as adding a callback function as an argument to a method.
+
+JavaScript allows the use of both single (') and double (") quotes to declare a string. Deciding which one to use generally comes down to personal preference, with some exceptions.
+
+Having two choices is great when a string has contractions or another piece of text that's in quotes. Just be careful that you don't close the string too early, which causes a syntax error.
+
+Here are some examples of mixing quotes:
+```js
+const grouchoContraction = "I've had a perfectly wonderful evening, but this wasn't it."; // Correct
+const quoteInString = "Groucho Marx once said 'Quote me as saying I was mis-quoted.'"; // Correct
+const uhOhGroucho = 'I've had a perfectly wonderful evening, but this wasn't it.'; // Incorrect
+```
+
+The assignment operator (```=```) in JavaScript assigns a value to a variable name. And the ```==``` and ```===``` operators check for equality (the triple ```===``` tests for strict equality, meaning both value and type are the same).
+
+The code below assigns x to be 2, which evaluates as true. Almost every value on its own in JavaScript evaluates to true, except what are known as the "falsy" values: false, 0, "" (an empty string), NaN, undefined, and null.
+```js
+let x = 1; // Correct
+let y = 2; // Correct
+if (x = y) { // Incorrect
+
+} else {
+
+}
+```
