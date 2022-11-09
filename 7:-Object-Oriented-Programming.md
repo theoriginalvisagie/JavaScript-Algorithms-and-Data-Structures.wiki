@@ -1,1 +1,97 @@
 OOP, or Object Oriented Programming, is one of the major approaches to the software development process. In OOP, objects and classes organize code to describe things and what they can do.
+
+# Objects:
+Think about things people see every day, like cars, shops, and birds. These are all objects: tangible things people can observe and interact with.
+
+What are some qualities of these objects? A car has wheels. Shops sell items. Birds have wings.
+
+These qualities, or properties, define what makes up an object. Note that similar objects share the same properties, but may have different values for those properties. For example, all cars have wheels, but not all cars have the same number of wheels.
+
+Objects in JavaScript are used to model real-world objects, giving them properties and behavior just like their real-world counterparts.
+
+Refer to [Objects](https://github.com/theoriginalvisagie/JavaScript-Algorithms-and-Data-Structures/wiki/1:---Basic-JavaScript#objects) to refresh on how to create objects and use them.
+
+## Methods In Objects:
+Objects can have a special type of property, called a _method_.
+
+Methods are properties that are functions. This adds different behavior to an object. Here is the duck example with a method:
+```js
+let duck = {
+  name: "Aflac",
+  numLegs: 2,
+  sayName: function() {return "The name of this duck is " + duck.name + ".";}
+};
+duck.sayName();
+```
+
+If an object has many references to its properties there is a greater chance for error.
+A way to avoid these issues is with the ```this``` keyword:
+```js
+let duck = {
+  name: "Aflac",
+  numLegs: 2,
+  sayName: function() {return "The name of this duck is " + this.name + ".";}
+};
+```
+
+## Constructors:
+Constructors are functions that create new objects. They define properties and behaviors that will belong to the new object. Think of them as a blueprint for the creation of new objects.
+```js
+function Bird() {
+  this.name = "Albert";
+  this.color = "blue";
+  this.numLegs = 2;
+}
+```
+
+This constructor defines a Bird object with properties name, color, and numLegs set to Albert, blue, and 2, respectively. Constructors follow a few conventions:
+
+ - Constructors are defined with a capitalized name to distinguish them from other functions that are not constructors.
+ - Constructors use the keyword this to set properties of the object they will create. Inside the constructor, this refers to the new object it will create.
+ - Constructors define properties and behaviors instead of returning a value as other functions might.
+
+We can create an object as follows:
+```js
+let bird = new Bird();
+```
+
+This creates an instance of the ```Bird()``` object we created earlier.
+
+## Adding Arguments To Constructors:
+What if you want birds with different values for name and color? It's possible to change the properties of each bird manually but that would be a lot of work. Suppose you were writing a program to keep track of hundreds or even thousands of different birds in an aviary. It would take a lot of time to create all the birds, then change the properties to different values for every one. To more easily create different Bird objects, you can design your Bird constructor to accept parameters:
+```js
+function Bird(name, color) {
+  this.name = name;
+  this.color = color;
+  this.numLegs = 2;
+}
+```
+
+After you can pass the arguments when you call the object:
+```js
+let bird = new Bird("Steve","Grey");
+```
+
+## Verify Constructors:
+Anytime a constructor function creates a new object, that object is said to be an instance of its constructor. JavaScript gives a convenient way to verify this with the instanceof operator. instanceof allows you to compare an object to a constructor, returning true or false based on whether or not that object was created with the constructor. Here's an example:
+```js
+let Bird = function(name, color) {
+  this.name = name;
+  this.color = color;
+  this.numLegs = 2;
+}
+
+let crow = new Bird("Alexis", "black");
+crow instanceof Bird;
+```
+
+## Prototype Properties:
+Since numLegs will probably have the same value for all instances of Bird, you essentially have a duplicated variable numLegs inside each Bird instance.
+
+This may not be an issue when there are only two instances, but imagine if there are millions of instances. That would be a lot of duplicated variables.
+
+A better way is to use the prototype of Bird. Properties in the prototype are shared among ALL instances of Bird. Here's how to add numLegs to the Bird prototype:
+```js
+Bird.prototype.numLegs = 2;
+```
+Now all instances of Bird have the numLegs property.
