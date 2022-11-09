@@ -88,3 +88,56 @@ numbers.splice(startIndex, amountToDelete, 13, 14);
 console.log(numbers);
 // Output = [10, 11, 12, 13, 14, 15].
 ```
+
+## Copy Array Items:
+There are multiple ways to copy the elements of an array. We are going to look at ```.slice()``` in this example. Rather than modifying an array, ```slice()``` copies or extracts a given number of elements to a new array, leaving the array it is called upon untouched. 
+
+```slice()``` takes only 2 parameters:
+- The index at which to begin extraction
+- the second is the index at which to stop extraction (extraction will occur up to, but not including the element at this index).
+
+```js
+let weatherConditions = ['rain', 'snow', 'sleet', 'hail', 'clear'];
+let todaysWeather = weatherConditions.slice(1, 3);
+// todaysWeather will be equal to  ['snow', 'sleet'].
+```
+
+Another way we can copy items it si by using the _spread operator_. This allows us to easily copy all of an array's elements, in order, with a simple and highly readable syntax. The spread syntax simply looks like this: ```...```.
+```js
+let thisArray = [true, true, undefined, false, null];
+let thatArray = [...thisArray];
+```
+
+## Combine Arrays:
+Another huge advantage of the spread operator is the ability to combine arrays, or to insert all the elements of one array into another, at any index. With more traditional syntaxes, we can concatenate arrays, but this only allows us to combine arrays at the end of one, and at the start of another.
+```js
+let thisArray = ['sage', 'rosemary', 'parsley', 'thyme'];
+let thatArray = ['basil', 'cilantro', ...thisArray, 'coriander'];
+```
+
+## Array Operations:
+### indexOf():
+Since arrays can be changed, or mutated, at any time, there's no guarantee about where a particular piece of data will be on a given array, or if that element even still exists. Luckily, JavaScript provides us with another built-in method, ```indexOf()```, that allows us to quickly and easily check for the presence of an element on an array.
+```js
+let fruits = ['apples', 'pears', 'oranges', 'peaches', 'pears'];
+
+fruits.indexOf('dates'); // returns -1
+fruits.indexOf('oranges'); // returns 2
+fruits.indexOf('pears'); // returns 1
+```
+
+## Iterate Through An Array:
+Sometimes when working with arrays, it is very handy to be able to iterate through each item to find one or more elements that we might need, or to manipulate an array based on which data items meet a certain set of criteria. Below we are going to look at the ```for()``` loop.
+```js
+function greaterThanTen(arr) {
+  let newArr = [];
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i] > 10) {
+      newArr.push(arr[i]);
+    }
+  }
+  return newArr;
+}
+
+greaterThanTen([2, 12, 8, 14, 80, 0, 1]);
+```
