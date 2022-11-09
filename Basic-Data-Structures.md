@@ -141,3 +141,25 @@ function greaterThanTen(arr) {
 
 greaterThanTen([2, 12, 8, 14, 80, 0, 1]);
 ```
+
+## Multi-Dimensional Arrays:
+One of the most powerful features when thinking of arrays as data structures, is that arrays can contain, or even be completely made up of other arrays.
+```js
+let nestedArray = [
+  ['deep'],
+  [
+    ['deeper'], ['deeper'] 
+  ],
+  [
+    [
+      ['deepest'], ['deepest']
+    ],
+    [
+      [
+        ['deepest-est?']
+      ]
+    ]
+  ]
+];
+```
+The deep array is nested 2 levels deep. The deeper arrays are 3 levels deep. The deepest arrays are 4 levels, and the deepest-est? is 5.
