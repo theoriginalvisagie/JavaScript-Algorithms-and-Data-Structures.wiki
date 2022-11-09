@@ -196,3 +196,33 @@ let nestedObject = {
 ```js
 nestedObject.data.onlineStatus.busy = 10;
 ```
+
+## Removing Items from an object:
+Let's revisit our foods object example one last time. If we wanted to remove the apples key, we can remove it by using the delete keyword like this:
+```js
+let foods = {
+  apples: 25,
+  oranges: 32,
+  plums: 28,
+  bananas: 13,
+  grapes: 35,
+  strawberries: 27
+};
+
+delete foods.apples;
+```
+
+## Checking For A Property:
+avaScript provides us with two different ways to do this. One uses the hasOwnProperty() method and the other uses the in keyword. If we have an object users with a property of Alan, we could check for its presence in either of the following ways:
+```js
+users.hasOwnProperty('Alan');
+'Alan' in users;
+```
+
+## Iterate Through An Object:
+Sometimes you may need to iterate through all the keys within an object. This requires a specific syntax in JavaScript called a for...in statement
+```js
+for (let user in users) {
+  console.log(user);
+}
+```
