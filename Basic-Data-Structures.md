@@ -163,3 +163,14 @@ let nestedArray = [
 ];
 ```
 The deep array is nested 2 levels deep. The deeper arrays are 3 levels deep. The deepest arrays are 4 levels, and the deepest-est? is 5.
+
+# Objects:
+At their most basic, objects are just collections of key-value pairs. In other words, they are pieces of data (values) mapped to unique identifiers called properties (keys). 
+```js
+const tekkenCharacter = {
+  player: 'Hwoarang',
+  fightingStyle: 'Tae Kwon Doe',
+  human: true
+};
+```
+The above code defines a Tekken video game character object called tekkenCharacter. It has three properties, each of which map to a specific value. We can assign aditional properties to the object by using [dot notation]() or [bracket notation]()
