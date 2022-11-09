@@ -173,4 +173,26 @@ const tekkenCharacter = {
   human: true
 };
 ```
-The above code defines a Tekken video game character object called tekkenCharacter. It has three properties, each of which map to a specific value. We can assign aditional properties to the object by using [dot notation]() or [bracket notation]()
+The above code defines a Tekken video game character object called tekkenCharacter. It has three properties, each of which map to a specific value. We can assign additional properties to the object by using [dot or bracket notation](https://github.com/theoriginalvisagie/JavaScript-Algorithms-and-Data-Structures/wiki/Basic-JavaScript#adding-properties-to-an-object).
+
+## Nested Objects:
+Now let's take a look at a slightly more complex object. Object properties can be nested to an arbitrary depth, and their values can be any type of data supported by JavaScript, including arrays and even other objects.
+```js
+let nestedObject = {
+  id: 28802695164,
+  date: 'December 31, 2016',
+  data: {
+    totalUsers: 99,
+    online: 80,
+    onlineStatus: {
+      active: 67,
+      away: 13,
+      busy: 8
+    }
+  }
+};
+```
+ While structures can quickly become complex, we can still use the same notations to access the information we need. 
+```js
+nestedObject.data.onlineStatus.busy = 10;
+```
