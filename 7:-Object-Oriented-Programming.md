@@ -195,4 +195,71 @@ let plane = {
 flyMixin(bird);
 flyMixin(plane);
 ```
-Here bird and plane are passed into flyMixin, which then assigns the fly function to each object. Now bird and plane can both fly:
+Here bird and plane are passed into flyMixin, which then assigns the fly function to each object. Now bird and plane can both fly.
+
+## Protecting Properties:
+
+In the previous heading, bird had a public property name. It is considered public because it can be accessed and changed outside of bird's definition.
+Therefore, any part of your code can easily change the name of bird to any value. Think about things like passwords and bank accounts being easily changeable by any part of your codebase. That could cause a lot of issues.
+
+The simplest way to make this public property private is by creating a variable within the constructor function. This changes the scope of that variable to be within the constructor function versus available globally. This way, the variable can only be accessed and changed by methods also within the constructor function.
+```js
+function Bird() {
+  let hatchedEgg = 10;
+
+  this.getHatchedEggCount = function() { 
+    return hatchedEgg;
+  };
+}
+let ducky = new Bird();
+ducky.getHatchedEggCount();
+```
+Here getHatchedEggCount is a privileged method, because it has access to the private variable hatchedEgg. This is possible because hatchedEgg is declared in the same context as getHatchedEggCount. In JavaScript, a function always has access to the context in which it was created. This is called **closure**.
+
+# IIFE (Immediately Invoked Function Expression):
+A common pattern in JavaScript is to execute a function as soon as it is declared:
+```js
+(function () {
+  console.log("Chirp, chirp!");
+})();
+```
+This is an anonymous function expression that executes right away, and outputs Chirp, chirp! immediately.
+
+## Create a module with IIFE:
+An immediately invoked function expression (IIFE) is often used to group related functionality into a single object or module. For example, an earlier heading defined two mixins:
+```js
+function glideMixin(obj) {
+  obj.glide = function() {
+    console.log("Gliding on the water");
+  };
+}
+function flyMixin(obj) {
+  obj.fly = function() {
+    console.log("Flying, wooosh!");
+  };
+}
+```
+
+We can group these mixins into a module as follows:
+```js
+let motionModule = (function () {
+  return {
+    glideMixin: function(obj) {
+      obj.glide = function() {
+        console.log("Gliding on the water");
+      };
+    },
+    flyMixin: function(obj) {
+      obj.fly = function() {
+        console.log("Flying, wooosh!");
+      };
+    }
+  }
+})();
+```
+
+Note that you have an immediately invoked function expression (IIFE) that returns an object motionModule. This returned object contains all of the mixin behaviors as properties of the object. The advantage of the module pattern is that all of the motion behaviors can be packaged into a single object that can then be used by other parts of your code. Here is an example using it:
+```js
+motionModule.glideMixin(duck);
+duck.glide();
+```
