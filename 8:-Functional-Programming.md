@@ -64,3 +64,15 @@ const statement2 = function() {
   console.log('hello world');
 };
 ```
+
+# Avoid External Dependence:
+Another principle of functional programming is to always declare your dependencies explicitly. This means if a function depends on a variable or object being present, then pass that variable or object directly into the function as an argument.
+There are several good consequences from this principle. The function is easier to test, you know exactly what input it takes, and it won't depend on anything else in your program.
+```js
+// The global variable
+let fixedValue = 4;
+
+function incrementer(args) {
+  return args = fixedValue + 1;
+}
+```
