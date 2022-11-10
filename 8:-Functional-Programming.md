@@ -59,6 +59,7 @@ const expression2 = function(input) {
 };
 
 // Imperative:
+const statement = () => console.log('hello world');
 const statement2 = function() {
   console.log('hello world');
 };
