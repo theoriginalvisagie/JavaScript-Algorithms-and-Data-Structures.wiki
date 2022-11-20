@@ -1,1 +1,1 @@
-Welcome to the avaScript-Algorithms-and-Data-Structures wiki!
+Welcome to the JavaScript-Algorithms-and-Data-Structures wiki!
